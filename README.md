@@ -2,7 +2,7 @@
   tamzidpeace · GitHub profile README
   100% English · adapts to GitHub light & dark mode
   Builder Console theme — phosphor green #46E08C on near-black, matching
-  the portfolio at https://tamzidpeace.vercel.app
+  the portfolio at https://curious-arafat.vercel.app
 -->
 
 <div align="center">
@@ -23,7 +23,7 @@
 
 Full-stack engineer at **Softzino Technologies** — primary engineer on a multi-tenant ERP ecosystem (Laravel, React, PostgreSQL, OIDC single sign-on, centralized billing). Before that, **Genie InfoTech**: 40+ shipped web & mobile projects for clients in Denmark and the Middle East. **60+ projects shipped** since 2020 across POS, e-commerce, fintech, healthcare and diagnostics.
 
-After hours I ship small tools that do one thing well — privacy by default, offline when it matters, no ads, no tracking, no dark patterns. Most of them are open source, and they all live in [the catalog](https://tamzidpeace.vercel.app/apps) on my site.
+After hours I ship small tools that do one thing well — privacy by default, offline when it matters, no ads, no tracking, no dark patterns. Most of them are open source, and they all live in [the catalog](https://curious-arafat.vercel.app/apps) on my site.
 
 <div align="center">
   <br clear="left" />
@@ -114,10 +114,10 @@ Real-time context-window monitor, bloat inspector, and threshold guard for AI-as
 ### `✉` say hello
 
 <div align="center">
-  <a href="https://tamzidpeace.vercel.app">
-    <img src="https://img.shields.io/badge/%E2%86%97_portfolio-tamzidpeace.vercel.app-46E08C?style=flat-square&labelColor=0B100D" alt="Portfolio" />
+  <a href="https://curious-arafat.vercel.app">
+    <img src="https://img.shields.io/badge/%E2%86%97_portfolio-curious-arafat.vercel.app-46E08C?style=flat-square&labelColor=0B100D" alt="Portfolio" />
   </a>
-  <a href="https://tamzidpeace.vercel.app/apps">
+  <a href="https://curious-arafat.vercel.app/apps">
     <img src="https://img.shields.io/badge/%E2%8A%99_catalog-31_apps-46E08C?style=flat-square&labelColor=0B100D" alt="App catalog" />
   </a>
   <a href="https://www.linkedin.com/in/arafat-kamal-8a7184194/">
