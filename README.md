@@ -14,7 +14,7 @@
 # Arafat Kamal
 
 <a href="https://github.com/tamzidpeace">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1200&color=46E08C&center=true&vCenter=true&width=720&lines=I+build+small%2C+sharp+tools+that+respect+their+users.;Privacy+by+default.+Local-first+when+it+matters.;Full-stack+engineer+%40+Softzino+Technologies;Made+in+Bangladesh+%C2%B7+shipped+worldwide" alt="Typing tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1200&color=46E08C&center=true&vCenter=true&width=720&lines=I+build+small%2C+sharp+tools+that+respect+their+users.;Privacy+by+default.+Local-first+when+it+matters.;Full-stack+engineer+%40+Akij+Venture;Made+in+Bangladesh+%C2%B7+shipped+worldwide" alt="Typing tagline" />
 </a>
 
 </div>
