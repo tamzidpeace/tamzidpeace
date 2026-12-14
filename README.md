@@ -14,14 +14,14 @@
 # Arafat Kamal
 
 <a href="https://github.com/tamzidpeace">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1200&color=46E08C&center=true&vCenter=true&width=720&lines=I+build+small%2C+sharp+tools+that+respect+their+users.;Privacy+by+default.+Local-first+when+it+matters.;Full-stack+engineer+%40+Akij+Venture;Made+in+Bangladesh+%C2%B7+shipped+worldwide" alt="Typing tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1200&color=46E08C&center=true&vCenter=true&width=720&lines=I+build+small%2C+sharp+tools+that+respect+their+users.;Privacy+by+default.+Local-first+when+it+matters.;Software+Engineer+%40+NeosCoder+%C2%B7+Akij+Venture;Made+in+Bangladesh+%C2%B7+shipped+worldwide" alt="Typing tagline" />
 </a>
 
 </div>
 
 ### `●` about
 
-Full-stack engineer at **Softzino Technologies** — primary engineer on a multi-tenant ERP ecosystem (Laravel, React, PostgreSQL, OIDC single sign-on, centralized billing). Before that, **Genie InfoTech**: 40+ shipped web & mobile projects for clients in Denmark and the Middle East. **60+ projects shipped** since 2020 across POS, e-commerce, fintech, healthcare and diagnostics.
+Software Engineer (Assistant Manager) at **NeosCoder (Akij Venture Group)** — building microservices, ERP, e-Procurement, and enterprise internal/client platforms with **Node.js**, **NestJS**, and **Next.js**, alongside cross-stack work in **Flutter**, **.NET**, **Rust**, and **Go**. Previously **Software Engineer & Team Lead** at **Softzino Technologies** (Jun 2023 – Nov 2026), leading Hishabi and a multi-tenant ERP ecosystem (Laravel, Vue 3, React, PostgreSQL, OIDC SSO, centralized billing), and **Genie InfoTech** (2020 – 2023), shipping 40+ web & mobile projects for clients in Denmark and the Middle East. **6+ years** and **60+ projects shipped** across ERP, e-Procurement, POS, e-commerce, fintech, healthcare, and diagnostics.
 
 After hours I ship small tools that do one thing well — privacy by default, offline when it matters, no ads, no tracking, no dark patterns. Most of them are open source, and they all live in [the catalog](https://curious-arafat.vercel.app/apps) on my site.
 
@@ -69,12 +69,12 @@ Real-time context-window monitor, bloat inspector, and threshold guard for AI-as
 <div align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,laravel,react,nodejs,nextjs,flutter,dart,rust,postgres,redis,docker,tailwind&perline=12&theme=dark" />
-      <img src="https://skillicons.dev/icons?i=ts,laravel,react,nodejs,nextjs,flutter,dart,rust,postgres,redis,docker,tailwind&perline=12&theme=light" alt="Tech stack icons" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,nextjs,ts,laravel,react,flutter,rust,go,dotnet,postgres,docker&perline=12&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,nextjs,ts,laravel,react,flutter,rust,go,dotnet,postgres,docker&perline=12&theme=light" alt="Tech stack icons" />
     </picture>
   </a>
 
-  <sub><b>Daily:</b> TypeScript · Laravel · React · Flutter · Node · PostgreSQL &nbsp;|&nbsp; <b>Also:</b> Rust · Tauri · Svelte · Next.js &nbsp;|&nbsp; <b>Learning:</b> NestJS</sub>
+  <sub><b>Core:</b> Node.js · NestJS · Next.js · TypeScript · Laravel · PostgreSQL &nbsp;|&nbsp; <b>Also:</b> Flutter · .NET · Rust · Go · Vue · React · Tauri · Docker</sub>
 
 </div>
 
@@ -120,7 +120,7 @@ Real-time context-window monitor, bloat inspector, and threshold guard for AI-as
   <a href="https://curious-arafat.vercel.app/apps">
     <img src="https://img.shields.io/badge/%E2%8A%99_catalog-31_apps-46E08C?style=flat-square&labelColor=0B100D" alt="App catalog" />
   </a>
-  <a href="https://www.linkedin.com/in/arafat-kamal-8a7184194/">
+  <a href="https://www.linkedin.com/in/arafat-kamal-3637b4122/">
     <img src="https://img.shields.io/badge/in-linkedin-46E08C?style=flat-square&logo=linkedin&logoColor=0B100D&labelColor=0B100D" alt="LinkedIn" />
   </a>
   <a href="https://twitter.com/arafat_kamal_">
