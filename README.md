@@ -14,16 +14,16 @@
 # Arafat Kamal
 
 <a href="https://github.com/tamzidpeace">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1200&color=46E08C&center=true&vCenter=true&width=720&lines=I+build+small%2C+sharp+tools+that+respect+their+users.;Privacy+by+default.+Local-first+when+it+matters.;Software+Engineer+%40+NeosCoder+%C2%B7+Akij+Venture;Made+in+Bangladesh+%C2%B7+shipped+worldwide" alt="Typing tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1200&color=46E08C&center=true&vCenter=true&width=720&lines=AI-First+Software+Engineer+%40+NeosCoder+%C2%B7+Akij+Venture;PHP+%26+Laravel+%C2%B7+Node.js%2C+NestJS+%26+Next.js;Building+beneficial+software+that+serves+people.;Made+in+Bangladesh+%C2%B7+shipped+worldwide" alt="Typing tagline" />
 </a>
 
 </div>
 
 ### `●` about
 
-Software Engineer (Assistant Manager) at **NeosCoder (Akij Venture Group)** — building microservices, ERP, e-Procurement, and enterprise internal/client platforms with **Node.js**, **NestJS**, and **Next.js**, alongside cross-stack work in **Flutter**, **.NET**, **Rust**, and **Go**. Previously **Software Engineer & Team Lead** at **Softzino Technologies** (Jun 2023 – Nov 2026), leading Hishabi and a multi-tenant ERP ecosystem (Laravel, Vue 3, React, PostgreSQL, OIDC SSO, centralized billing), and **Genie InfoTech** (2020 – 2023), shipping 40+ web & mobile projects for clients in Denmark and the Middle East. **6+ years** and **60+ projects shipped** across ERP, e-Procurement, POS, e-commerce, fintech, healthcare, and diagnostics.
+AI-First Full-Stack Software Engineer & competitive problem solver (programming contests & hackathons) at **NeosCoder (Akij Venture Group)** — building microservices, ERP, e-Procurement, and enterprise software with **Node.js**, **NestJS**, and **Next.js**, alongside cross-stack work in **Flutter**, **React Native**, **Native Android (Java)**, **Native iOS**, **.NET**, **Rust**, and **Go**. Deep roots in **PHP / Laravel**, **React**, and **Vue**; previously **Software Engineer & Team Lead** at **Softzino Technologies** (Jun 2023 – Nov 2026), leading Hishabi and a multi-tenant ERP ecosystem (Laravel, Vue 3, React, PostgreSQL, OIDC SSO, centralized billing), and **Genie InfoTech** (2020 – 2023), shipping production systems for local and international clients across ERP, accounting, POS, e-commerce, management systems, Facebook-style social media platforms, fintech, fleet management, and diagnostics. Actively exploring **AWS**, **microservices**, and **system design**.
 
-After hours I ship small tools that do one thing well — privacy by default, offline when it matters, no ads, no tracking, no dark patterns. Most of them are open source, and they all live in [the catalog](https://curious-arafat.vercel.app/apps) on my site.
+After hours I build open-source tools — privacy by default, offline when it matters, no ads, no tracking, no dark patterns — all listed in [the catalog](https://curious-arafat.vercel.app/apps) on my site. Guided by a simple purpose: building ethical, beneficial software that genuinely serves people — for good in this world and the hereafter.
 
 <div align="center">
   <br clear="left" />
@@ -69,12 +69,12 @@ Real-time context-window monitor, bloat inspector, and threshold guard for AI-as
 <div align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,nextjs,ts,laravel,react,flutter,rust,go,dotnet,postgres,docker&perline=12&theme=dark" />
-      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,nextjs,ts,laravel,react,flutter,rust,go,dotnet,postgres,docker&perline=12&theme=light" alt="Tech stack icons" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,nodejs,nestjs,nextjs,ts,react,vue,flutter,java,dotnet,rust,go,aws&perline=7&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,nestjs,nextjs,ts,react,vue,flutter,java,dotnet,rust,go,aws&perline=7&theme=light" alt="Tech stack icons" />
     </picture>
   </a>
 
-  <sub><b>Core:</b> Node.js · NestJS · Next.js · TypeScript · Laravel · PostgreSQL &nbsp;|&nbsp; <b>Also:</b> Flutter · .NET · Rust · Go · Vue · React · Tauri · Docker</sub>
+  <sub><b>Core:</b> PHP · Laravel · Node.js · NestJS · Next.js · TypeScript · React · Vue &nbsp;|&nbsp; <b>Mobile &amp; Systems:</b> Flutter · React Native · Android (Java) · iOS · .NET · Rust · Go &nbsp;|&nbsp; <b>Exploring:</b> AWS · Microservices · System Design</sub>
 
 </div>
 
